@@ -1,0 +1,12 @@
+# Exact installed versions are TO BE PINNED in the target Python environment via:
+# pip freeze > requirements.txt (or automatically recorded by run_all.ipynb)
+# Below are the libraries imported by src/ and run_all.ipynb:
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+openpyxl
+jupyter
+nbconvert
+ipykernel

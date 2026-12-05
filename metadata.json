@@ -1,0 +1,6 @@
+{
+  "name": "WiDS 2025 ADHD & Sex ML Workbench",
+  "description": "Reproducible traditional machine learning pipeline, weighted F1 metric laboratory, and academic project documentation for predicting ADHD diagnosis and sex from brain connectivity data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
